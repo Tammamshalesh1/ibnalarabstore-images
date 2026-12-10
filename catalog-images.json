@@ -1,0 +1,4 @@
+{
+  "_comment": "Map stable supplier product IDs to image paths. Populate only after matching against the approved catalog export.",
+  "images": {}
+}
